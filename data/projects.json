@@ -1,3 +1,11 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "title": "Ombud",
+      "summary": "Agente de IA de Programação.",
+      "status": "Estado inicial",
+      "date": "2026 - Forever",
+      "href": "projetos/ombud.html"
+    }
+  ]
 }
